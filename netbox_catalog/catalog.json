@@ -1,6 +1,6 @@
 {
     "version": "1.0.0",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-14",
     "plugins": {
         "netbox-access-lists": {
             "category": "Other",
@@ -12,9 +12,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 3,
-                "last_month": 12
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 9
             }
         },
         "netbox-access-paths": {
@@ -27,9 +27,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Packetflow-be/netbox-access-paths",
             "downloads": {
-                "last_day": 1,
-                "last_week": 23,
-                "last_month": 304
+                "last_day": 0,
+                "last_week": 28,
+                "last_month": 139
             }
         },
         "netbox-aci": {
@@ -42,9 +42,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/bechtle-bms/netbox-aci",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 30
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 17
             }
         },
         "netbox-aci-plugin": {
@@ -57,9 +57,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/pheus/netbox-aci-plugin",
             "downloads": {
-                "last_day": 2,
-                "last_week": 31,
-                "last_month": 101
+                "last_day": 1,
+                "last_week": 22,
+                "last_month": 107
             }
         },
         "netbox-acls": {
@@ -78,9 +78,9 @@
             "featured": true,
             "documentation_url": "https://github.com/netbox-community/netbox-acls",
             "downloads": {
-                "last_day": 31,
-                "last_week": 345,
-                "last_month": 2761
+                "last_day": 34,
+                "last_week": 434,
+                "last_month": 2791
             }
         },
         "netbox-agent": {
@@ -93,9 +93,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 4,
-                "last_week": 35,
-                "last_month": 214
+                "last_day": 1,
+                "last_week": 41,
+                "last_month": 168
             }
         },
         "netbox-agent-mcp": {
@@ -108,9 +108,9 @@
             "recommended": true,
             "documentation_url": "https://magicboxlab-ai.github.io/netbox-agent-mcp/",
             "downloads": {
-                "last_day": 5,
-                "last_week": 29,
-                "last_month": 147
+                "last_day": 1,
+                "last_week": 15,
+                "last_month": 104
             }
         },
         "netbox-ai-navigator": {
@@ -123,9 +123,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 12,
-                "last_month": 60
+                "last_day": 0,
+                "last_week": 16,
+                "last_month": 56
             }
         },
         "netbox-alembic": {
@@ -138,9 +138,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/cyberwitchery/alembic-sot-plugins",
             "downloads": {
-                "last_day": 4,
-                "last_week": 99,
-                "last_month": 138
+                "last_day": 1,
+                "last_week": 34,
+                "last_month": 160
             }
         },
         "netbox-animal-sounds": {
@@ -153,9 +153,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/netbox-community/netbox-animal-sounds",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 40
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 14
             }
         },
         "netbox-animal-sounds-test": {
@@ -168,9 +168,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/netbox-community/netbox-animal-sounds",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 45
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 37
             }
         },
         "netbox-announcement": {
@@ -183,9 +183,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/vas-git/netbox-announcement",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 56
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 39
             }
         },
         "netbox-api": {
@@ -198,9 +198,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 31
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 17
             }
         },
         "netbox-api-token-generator": {
@@ -214,8 +214,8 @@
             "documentation_url": "https://github.com/agrawald/netbox_api_token_generator.git",
             "downloads": {
                 "last_day": 2,
-                "last_week": 6,
-                "last_month": 61
+                "last_week": 12,
+                "last_month": 36
             }
         },
         "netbox-app-systems": {
@@ -228,9 +228,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 3,
-                "last_month": 33
+                "last_month": 29
             }
         },
         "netbox-assets": {
@@ -243,9 +243,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Maksym-Ototiuk/netbox-assets",
             "downloads": {
-                "last_day": 1,
-                "last_week": 33,
-                "last_month": 348
+                "last_day": 10,
+                "last_week": 132,
+                "last_month": 448
             }
         },
         "netbox-atlassian": {
@@ -262,9 +262,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-atlassian",
             "downloads": {
-                "last_day": 1,
-                "last_week": 102,
-                "last_month": 414
+                "last_day": 4,
+                "last_week": 31,
+                "last_month": 429
             }
         },
         "netbox-attachments": {
@@ -277,9 +277,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Kani999/netbox-attachments",
             "downloads": {
-                "last_day": 21,
-                "last_week": 474,
-                "last_month": 1856
+                "last_day": 44,
+                "last_week": 437,
+                "last_month": 1859
             }
         },
         "netbox-authorized-keys": {
@@ -292,9 +292,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/CESNET/netbox_authorized_keys",
             "downloads": {
-                "last_day": 1,
-                "last_week": 34,
-                "last_month": 221
+                "last_day": 3,
+                "last_week": 53,
+                "last_month": 149
             }
         },
         "netbox-aws-vpc-plugin": {
@@ -307,9 +307,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 3,
-                "last_week": 30,
-                "last_month": 125
+                "last_day": 5,
+                "last_week": 28,
+                "last_month": 124
             }
         },
         "netbox-better-templates": {
@@ -322,9 +322,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/radin-system/netbox-better-templates",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 13
+                "last_day": 0,
+                "last_week": 6,
+                "last_month": 16
             }
         },
         "netbox-bgp": {
@@ -342,9 +342,9 @@
             "featured": true,
             "documentation_url": "https://github.com/netbox-community/netbox-bgp",
             "downloads": {
-                "last_day": 149,
-                "last_week": 1989,
-                "last_month": 9872
+                "last_day": 146,
+                "last_week": 2468,
+                "last_month": 9998
             }
         },
         "netbox-biomed": {
@@ -357,9 +357,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/lquastana/netbox-biomed",
             "downloads": {
-                "last_day": 1,
-                "last_week": 2,
-                "last_month": 21
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 19
             }
         },
         "netbox-blade-chassis": {
@@ -372,7 +372,7 @@
             "recommended": true,
             "documentation_url": "https://github.com/aredoff/netbox-blade-chassis/",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 2,
                 "last_month": 14
             }
@@ -388,8 +388,8 @@
             "documentation_url": "",
             "downloads": {
                 "last_day": 2,
-                "last_week": 53,
-                "last_month": 263
+                "last_week": 10,
+                "last_month": 244
             }
         },
         "netbox-branch-guard": {
@@ -402,9 +402,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/KPTheProf/netbox_branch_guard",
             "downloads": {
-                "last_day": 2,
-                "last_week": 20,
-                "last_month": 163
+                "last_day": 1,
+                "last_week": 10,
+                "last_month": 77
             }
         },
         "netbox-branch-review": {
@@ -417,9 +417,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/chale1342/netbox-branch-review",
             "downloads": {
-                "last_day": 1,
-                "last_week": 1,
-                "last_month": 14
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 9
             }
         },
         "netbox-cabinet-view": {
@@ -432,9 +432,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/TheFlyingCorpse/netbox-cabinet-view",
             "downloads": {
-                "last_day": 2,
-                "last_week": 5,
-                "last_month": 68
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 66
             }
         },
         "netbox-cable-canvas": {
@@ -447,9 +447,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/CESNET/netbox-cable-manager",
             "downloads": {
-                "last_day": 4,
-                "last_week": 655,
-                "last_month": 655
+                "last_day": 0,
+                "last_week": 46,
+                "last_month": 701
             }
         },
         "netbox-cable-labels": {
@@ -462,9 +462,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jsenecal/netbox-cable-labels",
             "downloads": {
-                "last_day": 1,
-                "last_week": 38,
-                "last_month": 148
+                "last_day": 0,
+                "last_week": 12,
+                "last_month": 107
             }
         },
         "netbox-cable-patcher": {
@@ -477,9 +477,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 9,
-                "last_month": 41
+                "last_day": 0,
+                "last_week": 7,
+                "last_month": 37
             }
         },
         "netbox-cables-plus": {
@@ -492,9 +492,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 3,
-                "last_month": 16
+                "last_month": 13
             }
         },
         "netbox-cadplan": {
@@ -507,8 +507,8 @@
             "recommended": true,
             "documentation_url": "https://github.com/SelfSimon/netbox-cadplan",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
+                "last_day": 0,
+                "last_week": 4,
                 "last_month": 22
             }
         },
@@ -522,9 +522,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-canvas",
             "downloads": {
-                "last_day": 53,
-                "last_week": 1356,
-                "last_month": 1356
+                "last_day": 6,
+                "last_week": 779,
+                "last_month": 2135
             }
         },
         "netbox-catalyst-center": {
@@ -542,9 +542,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-catalyst-center",
             "downloads": {
-                "last_day": 22,
-                "last_week": 521,
-                "last_month": 1055
+                "last_day": 33,
+                "last_week": 465,
+                "last_month": 1495
             }
         },
         "netbox-ceph": {
@@ -557,9 +557,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/emersonfelipesp/netbox-ceph",
             "downloads": {
-                "last_day": 1,
-                "last_week": 13,
-                "last_month": 66
+                "last_day": 0,
+                "last_week": 7,
+                "last_month": 49
             }
         },
         "netbox-certificates": {
@@ -572,9 +572,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Fokkert/netbox-certificates",
             "downloads": {
-                "last_day": 21,
-                "last_week": 381,
-                "last_month": 381
+                "last_day": 12,
+                "last_week": 332,
+                "last_month": 713
             }
         },
         "netbox-certificates-plugin": {
@@ -587,9 +587,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Fokkert/netbox-certificates-plugin",
             "downloads": {
-                "last_day": 0,
-                "last_week": 17,
-                "last_month": 159
+                "last_day": 1,
+                "last_week": 32,
+                "last_month": 105
             }
         },
         "netbox-cesnet-services-plugin": {
@@ -602,9 +602,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 4,
-                "last_week": 350,
-                "last_month": 1315
+                "last_day": 8,
+                "last_week": 149,
+                "last_month": 1160
             }
         },
         "netbox-cf-backrefs": {
@@ -617,9 +617,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/cesnet/netbox-cf-backrefs",
             "downloads": {
-                "last_day": 1,
-                "last_week": 43,
-                "last_month": 99
+                "last_day": 0,
+                "last_week": 14,
+                "last_month": 91
             }
         },
         "netbox-change-control": {
@@ -632,9 +632,24 @@
             "recommended": true,
             "documentation_url": "https://github.com/antoinekh/netbox-change-control",
             "downloads": {
+                "last_day": 15,
+                "last_week": 161,
+                "last_month": 891
+            }
+        },
+        "netbox-change-review": {
+            "category": "Other",
+            "tags": [],
+            "certification": "untested",
+            "netbox_min_version": "4.7",
+            "netbox_max_version": null,
+            "notes": "Original, open-source change review / approval workflow for NetBox branches, built on top of netbox-branching.",
+            "recommended": true,
+            "documentation_url": "https://github.com/KinatoF/Netbox_Manager/tree/main/netbox-change-review",
+            "downloads": {
                 "last_day": 3,
-                "last_week": 109,
-                "last_month": 1071
+                "last_week": 117,
+                "last_month": 117
             }
         },
         "netbox-changelog-diff-plugin": {
@@ -647,8 +662,8 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 12,
-                "last_week": 19,
+                "last_day": 0,
+                "last_week": 5,
                 "last_month": 63
             }
         },
@@ -663,8 +678,8 @@
             "documentation_url": "",
             "downloads": {
                 "last_day": 1,
-                "last_week": 51,
-                "last_month": 175
+                "last_week": 15,
+                "last_month": 120
             }
         },
         "netbox-checkmk": {
@@ -677,9 +692,9 @@
             "recommended": true,
             "documentation_url": "https://gitlab.com/checkmk1/netbox_checkmk_plugin",
             "downloads": {
-                "last_day": 2,
-                "last_week": 11,
-                "last_month": 105
+                "last_day": 0,
+                "last_week": 34,
+                "last_month": 113
             }
         },
         "netbox-checkmk-sync": {
@@ -692,9 +707,9 @@
             "recommended": true,
             "documentation_url": "https://gitlab.thatsallmine.de/checkmk1/netbox_checkmk_sync",
             "downloads": {
-                "last_day": 1,
-                "last_week": 50,
-                "last_month": 677
+                "last_day": 5,
+                "last_week": 25,
+                "last_month": 357
             }
         },
         "netbox-circuit-prefix-link": {
@@ -707,8 +722,8 @@
             "recommended": true,
             "documentation_url": "https://github.com/averyhabbott/netbox-circuit-prefix-link",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
+                "last_day": 0,
+                "last_week": 5,
                 "last_month": 16
             }
         },
@@ -722,9 +737,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jasonyates/netbox-circuitmaintenance",
             "downloads": {
-                "last_day": 2,
-                "last_week": 38,
-                "last_month": 146
+                "last_day": 3,
+                "last_week": 11,
+                "last_month": 128
             }
         },
         "netbox-cisco-aci": {
@@ -737,9 +752,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/droolingtaz/netbox-cisco-aci",
             "downloads": {
-                "last_day": 1,
-                "last_week": 14,
-                "last_month": 73
+                "last_day": 11,
+                "last_week": 275,
+                "last_month": 316
             }
         },
         "netbox-cisco-cer": {
@@ -752,9 +767,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-cisco-cer",
             "downloads": {
-                "last_day": 1,
-                "last_week": 162,
-                "last_month": 558
+                "last_day": 5,
+                "last_week": 52,
+                "last_month": 610
             }
         },
         "netbox-cisco-ise": {
@@ -772,9 +787,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-cisco-ise",
             "downloads": {
-                "last_day": 2,
-                "last_week": 162,
-                "last_month": 428
+                "last_day": 1,
+                "last_week": 34,
+                "last_month": 427
             }
         },
         "netbox-cisco-support": {
@@ -787,9 +802,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/goebelmeier/netbox-cisco-support",
             "downloads": {
-                "last_day": 3,
-                "last_week": 11,
-                "last_month": 35
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 26
             }
         },
         "netbox-cisco-support-api": {
@@ -807,9 +822,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-cisco-support",
             "downloads": {
-                "last_day": 5,
-                "last_week": 58,
-                "last_month": 331
+                "last_day": 2,
+                "last_week": 51,
+                "last_month": 339
             }
         },
         "netbox-cisco-sync": {
@@ -822,9 +837,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/bleblas2/netbox-cisco-sync",
             "downloads": {
-                "last_day": 2,
-                "last_week": 221,
-                "last_month": 268
+                "last_day": 0,
+                "last_week": 9,
+                "last_month": 262
             }
         },
         "netbox-client": {
@@ -837,9 +852,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/nrfta/python-netbox-client",
             "downloads": {
-                "last_day": 2,
-                "last_week": 379,
-                "last_month": 1690
+                "last_day": 20,
+                "last_week": 522,
+                "last_month": 1589
             }
         },
         "netbox-cloud-pilot": {
@@ -852,9 +867,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Onemind-Services-LLC/netbox-cloud-pilot/",
             "downloads": {
-                "last_day": 5,
-                "last_week": 10,
-                "last_month": 158
+                "last_day": 1,
+                "last_week": 6,
+                "last_month": 144
             }
         },
         "netbox-cloudflare-plugin": {
@@ -868,8 +883,8 @@
             "documentation_url": "https://github.com/SaaShup/netbox-cloudflare-plugin",
             "downloads": {
                 "last_day": 1,
-                "last_week": 4,
-                "last_month": 47
+                "last_week": 8,
+                "last_month": 35
             }
         },
         "netbox-config-backup": {
@@ -882,9 +897,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 16,
-                "last_month": 167
+                "last_day": 0,
+                "last_week": 46,
+                "last_month": 154
             }
         },
         "netbox-config-diff": {
@@ -897,9 +912,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 10,
-                "last_week": 282,
-                "last_month": 1082
+                "last_day": 11,
+                "last_week": 239,
+                "last_month": 1092
             }
         },
         "netbox-console": {
@@ -912,9 +927,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/emersonfelipesp/netbox-cli",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 45
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 27
             }
         },
         "netbox-container-manager": {
@@ -927,9 +942,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ajklein/netbox-container-manager",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 1,
-                "last_month": 17
+                "last_month": 11
             }
         },
         "netbox-containers": {
@@ -942,9 +957,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/rk-it-at/netbox-containers",
             "downloads": {
-                "last_day": 1,
-                "last_week": 12,
-                "last_month": 89
+                "last_day": 2,
+                "last_week": 6,
+                "last_month": 48
             }
         },
         "netbox-contextmenus": {
@@ -957,9 +972,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/PieterL75/netbox_contextmenus",
             "downloads": {
-                "last_day": 6,
-                "last_week": 36,
-                "last_month": 220
+                "last_day": 3,
+                "last_week": 38,
+                "last_month": 217
             }
         },
         "netbox-contract": {
@@ -972,9 +987,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/mlebreuil/netbox-contract",
             "downloads": {
-                "last_day": 7,
-                "last_week": 342,
-                "last_month": 1873
+                "last_day": 13,
+                "last_week": 282,
+                "last_month": 1658
             }
         },
         "netbox-custom-field-profiles": {
@@ -987,9 +1002,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/mwallraf/netbox-custom-params-tab",
             "downloads": {
-                "last_day": 1,
-                "last_week": 15,
-                "last_month": 164
+                "last_day": 0,
+                "last_week": 11,
+                "last_month": 49
             }
         },
         "netbox-custom-objects-tab": {
@@ -1002,9 +1017,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/CESNET/netbox-custom-objects-tab",
             "downloads": {
-                "last_day": 11,
-                "last_week": 192,
-                "last_month": 359
+                "last_day": 3,
+                "last_week": 42,
+                "last_month": 355
             }
         },
         "netbox-custom-widget": {
@@ -1017,9 +1032,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-custom-widget",
             "downloads": {
-                "last_day": 2,
-                "last_week": 157,
-                "last_month": 504
+                "last_day": 5,
+                "last_week": 33,
+                "last_month": 525
             }
         },
         "netbox-cvexplorer": {
@@ -1032,9 +1047,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 10,
-                "last_month": 63
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 40
             }
         },
         "netbox-data-flows": {
@@ -1051,9 +1066,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Alef-Burzmali/netbox-data-flows",
             "downloads": {
-                "last_day": 31,
-                "last_week": 421,
-                "last_month": 1889
+                "last_day": 23,
+                "last_week": 388,
+                "last_month": 1802
             }
         },
         "netbox-data-import": {
@@ -1066,8 +1081,8 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 3,
-                "last_week": 33,
+                "last_day": 2,
+                "last_week": 27,
                 "last_month": 289
             }
         },
@@ -1081,9 +1096,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 26,
-                "last_month": 153
+                "last_day": 0,
+                "last_week": 5,
+                "last_month": 144
             }
         },
         "netbox-ddns": {
@@ -1097,8 +1112,8 @@
             "documentation_url": "https://github.com/sjm-steffann/netbox-ddns",
             "downloads": {
                 "last_day": 0,
-                "last_week": 47,
-                "last_month": 166
+                "last_week": 11,
+                "last_month": 113
             }
         },
         "netbox-device-importer": {
@@ -1111,8 +1126,8 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
+                "last_day": 0,
+                "last_week": 6,
                 "last_month": 30
             }
         },
@@ -1126,9 +1141,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/andy-shady-org/netbox-device-module-type-importer",
             "downloads": {
-                "last_day": 2,
-                "last_week": 18,
-                "last_month": 78
+                "last_day": 0,
+                "last_week": 9,
+                "last_month": 67
             }
         },
         "netbox-device-support-plugin": {
@@ -1141,9 +1156,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 19,
-                "last_month": 252
+                "last_day": 0,
+                "last_week": 11,
+                "last_month": 242
             }
         },
         "netbox-device-type-sync": {
@@ -1156,9 +1171,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Maksym-Ototiuk/netbox-device-type-sync",
             "downloads": {
-                "last_day": 8,
-                "last_week": 139,
-                "last_month": 501
+                "last_day": 3,
+                "last_week": 98,
+                "last_month": 348
             }
         },
         "netbox-device-view": {
@@ -1171,9 +1186,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/peterbaumert/netbox-device-view",
             "downloads": {
-                "last_day": 3,
-                "last_week": 290,
-                "last_month": 720
+                "last_day": 96,
+                "last_week": 308,
+                "last_month": 946
             }
         },
         "netbox-devicelayout": {
@@ -1186,9 +1201,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/dionrowney/netbox-devicelayout",
             "downloads": {
-                "last_day": 1,
-                "last_week": 1,
-                "last_month": 14
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 12
             }
         },
         "netbox-deviceportvisualizer": {
@@ -1201,9 +1216,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/averyhabbott/netbox-deviceportvisualizer",
             "downloads": {
-                "last_day": 1,
-                "last_week": 2,
-                "last_month": 23
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 18
             }
         },
         "netbox-devicetype-importer": {
@@ -1216,9 +1231,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/k01ek/netbox-devicetype-importer",
             "downloads": {
-                "last_day": 2,
-                "last_week": 11,
-                "last_month": 49
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 37
             }
         },
         "netbox-dhcp-kea-plugin": {
@@ -1231,9 +1246,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 27,
-                "last_month": 253
+                "last_day": 0,
+                "last_week": 14,
+                "last_month": 255
             }
         },
         "netbox-diagram": {
@@ -1246,9 +1261,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/netboxdiagram/netbox_diagram",
             "downloads": {
-                "last_day": 7,
-                "last_week": 25,
-                "last_month": 77
+                "last_day": 1,
+                "last_week": 46,
+                "last_month": 116
             }
         },
         "netbox-disaster-recovery-export": {
@@ -1261,9 +1276,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 44
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 25
             }
         },
         "netbox-disk": {
@@ -1276,9 +1291,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 36,
-                "last_week": 185,
-                "last_month": 356
+                "last_day": 2,
+                "last_week": 21,
+                "last_month": 280
             }
         },
         "netbox-disk-manager": {
@@ -1292,8 +1307,8 @@
             "documentation_url": "https://github.com/sfcompute/netbox-disk-manager",
             "downloads": {
                 "last_day": 2,
-                "last_week": 10,
-                "last_month": 199
+                "last_week": 14,
+                "last_month": 213
             }
         },
         "netbox-dlm": {
@@ -1306,9 +1321,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/droolingtaz/netbox-dlm",
             "downloads": {
-                "last_day": 1,
-                "last_week": 155,
-                "last_month": 551
+                "last_day": 11,
+                "last_week": 293,
+                "last_month": 745
             }
         },
         "netbox-dns": {
@@ -1321,9 +1336,24 @@
             "recommended": true,
             "documentation_url": "https://github.com/auroraresearchlab/netbox-dns",
             "downloads": {
-                "last_day": 29,
-                "last_week": 132,
-                "last_month": 360
+                "last_day": 6,
+                "last_week": 85,
+                "last_month": 386
+            }
+        },
+        "netbox-dns-inventory": {
+            "category": "Other",
+            "tags": [],
+            "certification": "untested",
+            "netbox_min_version": "4.7",
+            "netbox_max_version": null,
+            "notes": "Read-only, vendor-independent DNS inventory for NetBox.",
+            "recommended": true,
+            "documentation_url": "https://github.com/muratbulat/netbox-dns-inventory",
+            "downloads": {
+                "last_day": 0,
+                "last_week": 119,
+                "last_month": 119
             }
         },
         "netbox-docker-plugin": {
@@ -1340,9 +1370,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/SaaShup/netbox-docker-plugin",
             "downloads": {
-                "last_day": 9,
-                "last_week": 100,
-                "last_month": 792
+                "last_day": 7,
+                "last_week": 110,
+                "last_month": 749
             }
         },
         "netbox-documents": {
@@ -1355,9 +1385,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jasonyates/netbox-documents",
             "downloads": {
-                "last_day": 55,
-                "last_week": 918,
-                "last_month": 4507
+                "last_day": 106,
+                "last_week": 1445,
+                "last_month": 4756
             }
         },
         "netbox-documents-4-6-fork": {
@@ -1370,9 +1400,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Conman1533/netbox-documents",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 2,
-                "last_month": 19
+                "last_month": 18
             }
         },
         "netbox-drawio": {
@@ -1385,9 +1415,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/CESNET/netbox_drawio",
             "downloads": {
-                "last_day": 5,
-                "last_week": 91,
-                "last_month": 270
+                "last_day": 0,
+                "last_week": 77,
+                "last_month": 320
             }
         },
         "netbox-dwg": {
@@ -1400,9 +1430,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ITW-Welding-AB/netbox-dwg",
             "downloads": {
-                "last_day": 3,
+                "last_day": 0,
                 "last_week": 7,
-                "last_month": 30
+                "last_month": 28
             }
         },
         "netbox-dynamicmenu": {
@@ -1415,9 +1445,24 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 15
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 14
+            }
+        },
+        "netbox-effective-permissions": {
+            "category": "Other",
+            "tags": [],
+            "certification": "untested",
+            "netbox_min_version": "4.5",
+            "netbox_max_version": null,
+            "notes": "NetBox plugin that shows what a user can actually do, and where each permission comes from",
+            "recommended": true,
+            "documentation_url": "https://github.com/averyhabbott/netbox-effective-permissions",
+            "downloads": {
+                "last_day": 0,
+                "last_week": 122,
+                "last_month": 122
             }
         },
         "netbox-endpoints": {
@@ -1436,9 +1481,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-endpoints",
             "downloads": {
-                "last_day": 5,
-                "last_week": 320,
-                "last_month": 527
+                "last_day": 1,
+                "last_week": 39,
+                "last_month": 560
             }
         },
         "netbox-eosl": {
@@ -1451,9 +1496,9 @@
             "recommended": true,
             "documentation_url": "https://eosl.ai/",
             "downloads": {
-                "last_day": 4,
-                "last_week": 118,
-                "last_month": 283
+                "last_day": 3,
+                "last_week": 18,
+                "last_month": 281
             }
         },
         "netbox-excel": {
@@ -1466,9 +1511,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 22
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 17
             }
         },
         "netbox-explorer": {
@@ -1481,9 +1526,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/fciarfella/netbox-cli",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 40
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 33
             }
         },
         "netbox-facts": {
@@ -1496,9 +1541,24 @@
             "recommended": true,
             "documentation_url": "https://github.com/jsenecal/netbox-facts",
             "downloads": {
-                "last_day": 1,
-                "last_week": 9,
-                "last_month": 49
+                "last_day": 2,
+                "last_week": 4,
+                "last_month": 46
+            }
+        },
+        "netbox-firewall-manager": {
+            "category": "Other",
+            "tags": [],
+            "certification": "untested",
+            "netbox_min_version": "",
+            "netbox_max_version": null,
+            "notes": "Central management of host firewall policies (UFW, nftables) in NetBox.",
+            "recommended": true,
+            "documentation_url": "https://github.com/Maksym-Ototiuk/netbox-firewall-manager",
+            "downloads": {
+                "last_day": 5,
+                "last_week": 106,
+                "last_month": 106
             }
         },
         "netbox-firmware": {
@@ -1511,9 +1571,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/BartZimmo/netbox_firmware",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 34
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 20
             }
         },
         "netbox-floorplan-plugin": {
@@ -1526,9 +1586,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/netbox-community/netbox-floorplan-plugin.git",
             "downloads": {
-                "last_day": 73,
-                "last_week": 1343,
-                "last_month": 5786
+                "last_day": 146,
+                "last_week": 1816,
+                "last_month": 6188
             }
         },
         "netbox-fms": {
@@ -1541,9 +1601,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jsenecal/netbox-fms",
             "downloads": {
-                "last_day": 7,
-                "last_week": 86,
-                "last_month": 607
+                "last_day": 5,
+                "last_week": 44,
+                "last_month": 519
             }
         },
         "netbox-folderview": {
@@ -1556,9 +1616,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/averyhabbott/netbox-folderview",
             "downloads": {
-                "last_day": 3,
-                "last_week": 29,
-                "last_month": 59
+                "last_day": 0,
+                "last_week": 14,
+                "last_month": 62
             }
         },
         "netbox-freeipa": {
@@ -1571,9 +1631,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/neverlless/netbox-freeipa",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 46
+                "last_day": 0,
+                "last_week": 45,
+                "last_month": 79
             }
         },
         "netbox-gateways": {
@@ -1587,8 +1647,8 @@
             "documentation_url": "",
             "downloads": {
                 "last_day": 2,
-                "last_week": 36,
-                "last_month": 159
+                "last_week": 24,
+                "last_month": 135
             }
         },
         "netbox-geoview": {
@@ -1601,9 +1661,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/phlpr/netbox_geoview",
             "downloads": {
-                "last_day": 2,
-                "last_week": 49,
-                "last_month": 382
+                "last_day": 1,
+                "last_week": 6,
+                "last_month": 238
             }
         },
         "netbox-gitlab": {
@@ -1616,9 +1676,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/solcon/netbox-gitlab",
             "downloads": {
-                "last_day": 2,
-                "last_week": 18,
-                "last_month": 80
+                "last_day": 0,
+                "last_week": 16,
+                "last_month": 67
             }
         },
         "netbox-graylog": {
@@ -1635,9 +1695,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-graylog",
             "downloads": {
-                "last_day": 2,
-                "last_week": 60,
-                "last_month": 317
+                "last_day": 0,
+                "last_week": 116,
+                "last_month": 420
             }
         },
         "netbox-healthcheck-plugin": {
@@ -1650,9 +1710,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 16,
-                "last_week": 262,
-                "last_month": 1194
+                "last_day": 17,
+                "last_week": 317,
+                "last_month": 1175
             }
         },
         "netbox-hidebox": {
@@ -1665,9 +1725,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 23,
-                "last_month": 86
+                "last_day": 0,
+                "last_week": 6,
+                "last_month": 75
             }
         },
         "netbox-history": {
@@ -1680,9 +1740,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/averyhabbott/netbox-history",
             "downloads": {
-                "last_day": 2,
+                "last_day": 0,
                 "last_week": 3,
-                "last_month": 21
+                "last_month": 18
             }
         },
         "netbox-idrac-inventory": {
@@ -1695,9 +1755,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/kifeo/netbox-idrac-inventory",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 81
+                "last_day": 0,
+                "last_week": 8,
+                "last_month": 62
             }
         },
         "netbox-iec62443": {
@@ -1710,9 +1770,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Packetflow-be/netbox-iec62443",
             "downloads": {
-                "last_day": 1,
-                "last_week": 15,
-                "last_month": 295
+                "last_day": 0,
+                "last_week": 12,
+                "last_month": 73
             }
         },
         "netbox-incidents": {
@@ -1725,9 +1785,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Zhakhongir/netbox-incidents-plugin",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 27
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 21
             }
         },
         "netbox-initializers": {
@@ -1741,8 +1801,8 @@
             "documentation_url": "",
             "downloads": {
                 "last_day": 7,
-                "last_week": 120,
-                "last_month": 1223
+                "last_week": 177,
+                "last_month": 647
             }
         },
         "netbox-interface-name-rules": {
@@ -1755,9 +1815,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 7,
-                "last_week": 28,
-                "last_month": 261
+                "last_day": 1,
+                "last_week": 128,
+                "last_month": 327
             }
         },
         "netbox-interface-profiles": {
@@ -1770,9 +1830,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 16,
-                "last_month": 62
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 42
             }
         },
         "netbox-interface-sync": {
@@ -1800,9 +1860,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 38,
-                "last_week": 789,
-                "last_month": 3720
+                "last_day": 86,
+                "last_week": 1050,
+                "last_month": 3965
             }
         },
         "netbox-interface-view": {
@@ -1815,9 +1875,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ITW-Welding-AB/netbox-plugin-interface-view",
             "downloads": {
-                "last_day": 4,
-                "last_week": 6,
-                "last_month": 64
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 48
             }
         },
         "netbox-inventory": {
@@ -1835,9 +1895,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ArnesSI/netbox-inventory",
             "downloads": {
-                "last_day": 227,
-                "last_week": 2568,
-                "last_month": 10246
+                "last_day": 484,
+                "last_week": 3978,
+                "last_month": 12166
             }
         },
         "netbox-inventory-toolkit": {
@@ -1850,9 +1910,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Blalange/netbox-inventory-toolkit",
             "downloads": {
-                "last_day": 1,
-                "last_week": 9,
-                "last_month": 181
+                "last_day": 0,
+                "last_week": 6,
+                "last_month": 97
             }
         },
         "netbox-inventree-sync": {
@@ -1865,9 +1925,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/edurbs/netbox-inventree-sync",
             "downloads": {
-                "last_day": 5,
-                "last_week": 34,
-                "last_month": 699
+                "last_day": 2,
+                "last_week": 19,
+                "last_month": 167
             }
         },
         "netbox-ip-history": {
@@ -1880,9 +1940,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/muratbulat/netbox-ip-history/",
             "downloads": {
-                "last_day": 11,
-                "last_week": 108,
-                "last_month": 292
+                "last_day": 1,
+                "last_week": 345,
+                "last_month": 501
             }
         },
         "netbox-ip-monitor": {
@@ -1895,9 +1955,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Future998/netbox-ip-monitor",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 32
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 25
             }
         },
         "netbox-ip-permissions-synchronization": {
@@ -1910,9 +1970,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/LoH-lu/netbox_ip_permissions_synchronization/",
             "downloads": {
-                "last_day": 1,
-                "last_week": 13,
-                "last_month": 55
+                "last_day": 0,
+                "last_week": 8,
+                "last_month": 59
             }
         },
         "netbox-ipam-grouping": {
@@ -1925,9 +1985,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/bogdan-iot/netbox-ipam-grouping",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 52
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 46
             }
         },
         "netbox-ipam-treeview-plugin": {
@@ -1940,9 +2000,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/thomaschristory/netbox-ipam-treeview-plugin",
             "downloads": {
-                "last_day": 1,
-                "last_week": 46,
-                "last_month": 190
+                "last_day": 0,
+                "last_week": 18,
+                "last_month": 155
             }
         },
         "netbox-ipcalculator": {
@@ -1955,9 +2015,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/PieterL75/netbox_ipcalculator",
             "downloads": {
-                "last_day": 29,
-                "last_week": 582,
-                "last_month": 2508
+                "last_day": 45,
+                "last_week": 553,
+                "last_month": 2546
             }
         },
         "netbox-ipv4-tools": {
@@ -1970,9 +2030,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/mlongo4290/netbox-ipv4-tools",
             "downloads": {
-                "last_day": 2,
-                "last_week": 6,
-                "last_month": 57
+                "last_day": 1,
+                "last_week": 9,
+                "last_month": 50
             }
         },
         "netbox-is-risks": {
@@ -1985,9 +2045,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 5,
-                "last_month": 35
+                "last_month": 26
             }
         },
         "netbox-it-landscape": {
@@ -2000,9 +2060,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 25
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 22
             }
         },
         "netbox-kafka-consumer": {
@@ -2015,9 +2075,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ebusto/netbox-kafka-consumer",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 50
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 34
             }
         },
         "netbox-kafka-producer": {
@@ -2030,9 +2090,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ebusto/netbox-kafka-producer",
             "downloads": {
-                "last_day": 3,
-                "last_week": 11,
-                "last_month": 97
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 48
             }
         },
         "netbox-kea": {
@@ -2060,9 +2120,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/francoismdj/netbox-kea-dhcp",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 31
+                "last_day": 0,
+                "last_week": 4,
+                "last_month": 23
             }
         },
         "netbox-kea-ng": {
@@ -2075,9 +2135,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/marcinpsk/netbox-kea",
             "downloads": {
-                "last_day": 98,
-                "last_week": 360,
-                "last_month": 1743
+                "last_day": 2,
+                "last_week": 128,
+                "last_month": 1390
             }
         },
         "netbox-kentik": {
@@ -2090,9 +2150,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/kentik/netbox-kentik/",
             "downloads": {
-                "last_day": 5,
-                "last_week": 36,
-                "last_month": 227
+                "last_day": 0,
+                "last_week": 10,
+                "last_month": 123
             }
         },
         "netbox-labels": {
@@ -2105,9 +2165,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/N34AY/netbox-labels",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 50
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 47
             }
         },
         "netbox-lantronix": {
@@ -2120,9 +2180,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 3,
-                "last_week": 110,
-                "last_month": 1407
+                "last_day": 41,
+                "last_week": 299,
+                "last_month": 925
             }
         },
         "netbox-librenms-experimental-plugin": {
@@ -2135,9 +2195,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 4,
-                "last_week": 7,
-                "last_month": 28
+                "last_day": 0,
+                "last_week": 6,
+                "last_month": 31
             }
         },
         "netbox-librenms-plugin": {
@@ -2154,9 +2214,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/bonzo81/netbox-librenms-plugin",
             "downloads": {
-                "last_day": 33,
-                "last_week": 194,
-                "last_month": 780
+                "last_day": 3,
+                "last_week": 115,
+                "last_month": 694
             }
         },
         "netbox-license": {
@@ -2169,9 +2229,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 0,
-                "last_week": 9,
-                "last_month": 123
+                "last_day": 7,
+                "last_week": 13,
+                "last_month": 110
             }
         },
         "netbox-lifecycle": {
@@ -2190,9 +2250,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/DanSheps/netbox-lifecycle",
             "downloads": {
-                "last_day": 46,
-                "last_week": 1023,
-                "last_month": 3910
+                "last_day": 131,
+                "last_week": 1303,
+                "last_month": 4242
             }
         },
         "netbox-lists": {
@@ -2210,8 +2270,8 @@
             "documentation_url": "https://github.com/netbox-community/netbox-lists",
             "downloads": {
                 "last_day": 48,
-                "last_week": 429,
-                "last_month": 1885
+                "last_week": 433,
+                "last_month": 1896
             }
         },
         "netbox-load-balancing": {
@@ -2224,9 +2284,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/andy-shady-org/netbox-load-balancing",
             "downloads": {
-                "last_day": 7,
-                "last_week": 81,
-                "last_month": 390
+                "last_day": 3,
+                "last_week": 181,
+                "last_month": 526
             }
         },
         "netbox-loadbalancer-plugin": {
@@ -2254,9 +2314,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/SerhiiZahuba/netbox-loki",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 22
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 14
             }
         },
         "netbox-macadress": {
@@ -2269,9 +2329,9 @@
             "recommended": true,
             "documentation_url": "https://macadress.com",
             "downloads": {
-                "last_day": 1,
-                "last_week": 158,
-                "last_month": 214
+                "last_day": 0,
+                "last_week": 165,
+                "last_month": 374
             }
         },
         "netbox-maintenance-device": {
@@ -2284,9 +2344,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/diegogodoy06/netbox-maintenance-device",
             "downloads": {
-                "last_day": 1,
-                "last_week": 48,
-                "last_month": 297
+                "last_day": 2,
+                "last_week": 29,
+                "last_month": 241
             }
         },
         "netbox-manager": {
@@ -2299,9 +2359,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/osism/netbox-manager",
             "downloads": {
-                "last_day": 17,
-                "last_week": 227,
-                "last_month": 837
+                "last_day": 4,
+                "last_week": 66,
+                "last_month": 679
             }
         },
         "netbox-map": {
@@ -2314,9 +2374,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/DenDanskeMine/netbox-map",
             "downloads": {
-                "last_day": 31,
-                "last_week": 456,
-                "last_month": 1488
+                "last_day": 23,
+                "last_week": 216,
+                "last_month": 1376
             }
         },
         "netbox-mcp": {
@@ -2329,9 +2389,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/mhajder/netbox-mcp",
             "downloads": {
-                "last_day": 7,
-                "last_week": 117,
-                "last_month": 1716
+                "last_day": 14,
+                "last_week": 219,
+                "last_month": 685
             }
         },
         "netbox-mcp-server": {
@@ -2344,9 +2404,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/netboxlabs/netbox-mcp-server",
             "downloads": {
-                "last_day": 29,
-                "last_week": 804,
-                "last_month": 1410
+                "last_day": 48,
+                "last_week": 894,
+                "last_month": 2304
             }
         },
         "netbox-mcp-server-extended": {
@@ -2359,9 +2419,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
+                "last_day": 1,
                 "last_week": 26,
-                "last_month": 130
+                "last_month": 110
             }
         },
         "netbox-memory-input": {
@@ -2374,9 +2434,9 @@
             "recommended": true,
             "documentation_url": "https://eww.at",
             "downloads": {
-                "last_day": 2,
-                "last_week": 4,
-                "last_month": 31
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 22
             }
         },
         "netbox-meraki": {
@@ -2389,9 +2449,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/tkdebnath/netbox-meraki",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 22
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 16
             }
         },
         "netbox-metatype-importer": {
@@ -2405,8 +2465,8 @@
             "documentation_url": "https://github.com/Onemind-Services-LLC/netbox-metatype-importer",
             "downloads": {
                 "last_day": 10,
-                "last_week": 59,
-                "last_month": 464
+                "last_week": 55,
+                "last_month": 467
             }
         },
         "netbox-monitoring": {
@@ -2419,9 +2479,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/phlpr/netbox_monitoring",
             "downloads": {
-                "last_day": 3,
-                "last_week": 12,
-                "last_month": 159
+                "last_day": 1,
+                "last_week": 97,
+                "last_month": 240
             }
         },
         "netbox-more-metrics": {
@@ -2434,9 +2494,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 23,
-                "last_week": 97,
-                "last_month": 536
+                "last_day": 1,
+                "last_week": 50,
+                "last_month": 474
             }
         },
         "netbox-multichassis-lag": {
@@ -2449,9 +2509,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 18
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 15
             }
         },
         "netbox-napalm-plugin": {
@@ -2468,9 +2528,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/netbox-community/netbox-napalm-plugin",
             "downloads": {
-                "last_day": 21,
-                "last_week": 400,
-                "last_month": 2206
+                "last_day": 58,
+                "last_week": 721,
+                "last_month": 2335
             }
         },
         "netbox-nas": {
@@ -2483,9 +2543,24 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 7,
-                "last_week": 120,
-                "last_month": 139
+                "last_day": 1,
+                "last_week": 9,
+                "last_month": 141
+            }
+        },
+        "netbox-netlens": {
+            "category": "Other",
+            "tags": [],
+            "certification": "untested",
+            "netbox_min_version": "4.7",
+            "netbox_max_version": null,
+            "notes": "Automatic layer 2 network diagrams from NetBox data",
+            "recommended": true,
+            "documentation_url": "",
+            "downloads": {
+                "last_day": 159,
+                "last_week": 274,
+                "last_month": 274
             }
         },
         "netbox-netscaler": {
@@ -2498,9 +2573,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-netscaler",
             "downloads": {
-                "last_day": 3,
-                "last_week": 147,
-                "last_month": 669
+                "last_day": 2,
+                "last_week": 37,
+                "last_month": 706
             }
         },
         "netbox-network-canvas-plugin": {
@@ -2513,9 +2588,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 54
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 43
             }
         },
         "netbox-network-diagram": {
@@ -2528,8 +2603,8 @@
             "recommended": true,
             "documentation_url": "https://github.com/entooone/netbox-network-diagram",
             "downloads": {
-                "last_day": 1,
-                "last_week": 1,
+                "last_day": 0,
+                "last_week": 3,
                 "last_month": 16
             }
         },
@@ -2543,9 +2618,9 @@
             "recommended": true,
             "documentation_url": "https://gitlab.cesnet.cz/701/done/netbox_network_importer",
             "downloads": {
-                "last_day": 1,
-                "last_week": 13,
-                "last_month": 30
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 27
             }
         },
         "netbox-ninja-plugin": {
@@ -2558,9 +2633,9 @@
             "recommended": true,
             "documentation_url": "https://rautanen.io",
             "downloads": {
-                "last_day": 2,
-                "last_week": 26,
-                "last_month": 163
+                "last_day": 40,
+                "last_week": 81,
+                "last_month": 179
             }
         },
         "netbox-nornir": {
@@ -2573,9 +2648,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 6,
-                "last_month": 21
+                "last_day": 0,
+                "last_week": 5,
+                "last_month": 22
             }
         },
         "netbox-notices": {
@@ -2588,9 +2663,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jsenecal/netbox-notices",
             "downloads": {
-                "last_day": 8,
-                "last_week": 58,
-                "last_month": 209
+                "last_day": 2,
+                "last_week": 39,
+                "last_month": 189
             }
         },
         "netbox-nsm": {
@@ -2603,9 +2678,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/christianbur/netbox-nsm",
             "downloads": {
-                "last_day": 33,
-                "last_week": 40,
-                "last_month": 192
+                "last_day": 0,
+                "last_week": 60,
+                "last_month": 209
             }
         },
         "netbox-nso-plugin": {
@@ -2618,9 +2693,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 5,
-                "last_week": 42,
-                "last_month": 476
+                "last_day": 1,
+                "last_week": 112,
+                "last_month": 358
             }
         },
         "netbox-nutanix": {
@@ -2633,9 +2708,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-nutanix",
             "downloads": {
-                "last_day": 1,
-                "last_week": 158,
-                "last_month": 296
+                "last_day": 24,
+                "last_week": 190,
+                "last_month": 486
             }
         },
         "netbox-object-storage": {
@@ -2648,9 +2723,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 3,
-                "last_week": 6,
-                "last_month": 40
+                "last_day": 0,
+                "last_week": 5,
+                "last_month": 31
             }
         },
         "netbox-oidc-group-sync": {
@@ -2664,8 +2739,8 @@
             "documentation_url": "https://github.com/dcode/netbox-oidc-group-sync",
             "downloads": {
                 "last_day": 1,
-                "last_week": 6,
-                "last_month": 26
+                "last_week": 1,
+                "last_month": 21
             }
         },
         "netbox-openbao": {
@@ -2679,8 +2754,8 @@
             "documentation_url": "https://github.com/emersonfelipesp/netbox-openbao",
             "downloads": {
                 "last_day": 2,
-                "last_week": 32,
-                "last_month": 286
+                "last_week": 275,
+                "last_month": 547
             }
         },
         "netbox-openbao-ansible": {
@@ -2693,9 +2768,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/emersonfelipesp/netbox-openbao-ansible",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 33
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 26
             }
         },
         "netbox-openbao-broker": {
@@ -2708,9 +2783,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 8,
-                "last_month": 22
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 20
             }
         },
         "netbox-opennebula-sync": {
@@ -2724,8 +2799,8 @@
             "documentation_url": "https://github.com/mael-chouteau/netbox-opennebula-sync",
             "downloads": {
                 "last_day": 3,
-                "last_week": 36,
-                "last_month": 491
+                "last_week": 20,
+                "last_month": 511
             }
         },
         "netbox-opennms-plugin": {
@@ -2738,9 +2813,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/no42-org/netbox-opennms-plugin",
             "downloads": {
-                "last_day": 6,
-                "last_week": 33,
-                "last_month": 310
+                "last_day": 1,
+                "last_week": 95,
+                "last_month": 259
             }
         },
         "netbox-opentelemetry-plugin": {
@@ -2753,9 +2828,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/thomaschristory/netbox-opentelemetry-plugin",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 106
+                "last_day": 0,
+                "last_week": 13,
+                "last_month": 74
             }
         },
         "netbox-ops-suite": {
@@ -2768,9 +2843,9 @@
             "recommended": true,
             "documentation_url": "https://redundix.com",
             "downloads": {
-                "last_day": 1,
-                "last_week": 11,
-                "last_month": 156
+                "last_day": 0,
+                "last_week": 7,
+                "last_month": 66
             }
         },
         "netbox-optics": {
@@ -2783,7 +2858,7 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 3,
                 "last_month": 18
             }
@@ -2798,9 +2873,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/r2unit/netbox-orchestrator",
             "downloads": {
-                "last_day": 1,
-                "last_week": 9,
-                "last_month": 175
+                "last_day": 3,
+                "last_week": 46,
+                "last_month": 165
             }
         },
         "netbox-osp": {
@@ -2813,9 +2888,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/iamjohnnymac/netbox-osp",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 47
+                "last_day": 0,
+                "last_week": 6,
+                "last_month": 36
             }
         },
         "netbox-ot": {
@@ -2829,8 +2904,8 @@
             "documentation_url": "https://github.com/Packetflow-be/netbox-ot",
             "downloads": {
                 "last_day": 3,
-                "last_week": 75,
-                "last_month": 1231
+                "last_week": 53,
+                "last_month": 931
             }
         },
         "netbox-otp-plugin": {
@@ -2843,9 +2918,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/k1nky/netbox-otp-plugin",
             "downloads": {
-                "last_day": 9,
-                "last_week": 181,
-                "last_month": 780
+                "last_day": 8,
+                "last_week": 281,
+                "last_month": 926
             }
         },
         "netbox-oxidized": {
@@ -2858,9 +2933,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-oxidized",
             "downloads": {
-                "last_day": 7,
-                "last_week": 72,
-                "last_month": 319
+                "last_day": 1,
+                "last_week": 56,
+                "last_month": 339
             }
         },
         "netbox-oxidized-viewer": {
@@ -2874,8 +2949,8 @@
             "documentation_url": "https://github.com/CG-Djazairi/netbox-oxidized-viewer",
             "downloads": {
                 "last_day": 1,
-                "last_week": 10,
-                "last_month": 57
+                "last_week": 8,
+                "last_month": 59
             }
         },
         "netbox-packer": {
@@ -2888,9 +2963,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 12,
-                "last_month": 67
+                "last_day": 0,
+                "last_week": 7,
+                "last_month": 48
             }
         },
         "netbox-panorama-configpump-plugin": {
@@ -2903,9 +2978,9 @@
             "recommended": true,
             "documentation_url": "https://rautanen.io",
             "downloads": {
-                "last_day": 13,
-                "last_week": 38,
-                "last_month": 269
+                "last_day": 0,
+                "last_week": 9,
+                "last_month": 169
             }
         },
         "netbox-passwork": {
@@ -2919,8 +2994,8 @@
             "documentation_url": "https://github.com/krasotinpa/netbox-passwork-plugin",
             "downloads": {
                 "last_day": 1,
-                "last_week": 5,
-                "last_month": 53
+                "last_week": 1,
+                "last_month": 33
             }
         },
         "netbox-pathways": {
@@ -2934,8 +3009,8 @@
             "documentation_url": "https://github.com/jsenecal/netbox-pathways",
             "downloads": {
                 "last_day": 2,
-                "last_week": 51,
-                "last_month": 461
+                "last_week": 123,
+                "last_month": 518
             }
         },
         "netbox-pbs": {
@@ -2948,9 +3023,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/emersonfelipesp/netbox-pbs",
             "downloads": {
-                "last_day": 1,
-                "last_week": 15,
-                "last_month": 98
+                "last_day": 0,
+                "last_week": 19,
+                "last_month": 86
             }
         },
         "netbox-pdm": {
@@ -2963,9 +3038,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/emersonfelipesp/netbox-pdm",
             "downloads": {
-                "last_day": 1,
-                "last_week": 10,
-                "last_month": 79
+                "last_day": 0,
+                "last_week": 11,
+                "last_month": 63
             }
         },
         "netbox-pdns-connector": {
@@ -2978,9 +3053,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/mael-chouteau/netbox-pdns-connector",
             "downloads": {
-                "last_day": 4,
-                "last_week": 30,
-                "last_month": 269
+                "last_day": 5,
+                "last_week": 21,
+                "last_month": 290
             }
         },
         "netbox-pdu-control": {
@@ -2993,9 +3068,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 32,
-                "last_month": 88
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 82
             }
         },
         "netbox-pdu-plugin": {
@@ -3009,8 +3084,8 @@
             "documentation_url": "",
             "downloads": {
                 "last_day": 0,
-                "last_week": 0,
-                "last_month": 2
+                "last_week": 1,
+                "last_month": 1
             }
         },
         "netbox-peering-manager": {
@@ -3023,9 +3098,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jsenecal/netbox-peering-manager",
             "downloads": {
-                "last_day": 1,
-                "last_week": 157,
-                "last_month": 543
+                "last_day": 12,
+                "last_week": 300,
+                "last_month": 695
             }
         },
         "netbox-permissions-matrix-plugin": {
@@ -3038,9 +3113,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/thomaschristory/netbox-permissions-matrix-plugin",
             "downloads": {
-                "last_day": 2,
-                "last_week": 8,
-                "last_month": 139
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 91
             }
         },
         "netbox-phonenum": {
@@ -3053,9 +3128,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 2,
-                "last_month": 13
+                "last_month": 12
             }
         },
         "netbox-ping": {
@@ -3068,9 +3143,39 @@
             "recommended": true,
             "documentation_url": "https://github.com/DenDanskeMine/netbox-ping",
             "downloads": {
-                "last_day": 14,
-                "last_week": 142,
-                "last_month": 601
+                "last_day": 9,
+                "last_week": 163,
+                "last_month": 602
+            }
+        },
+        "netbox-ping-ng": {
+            "category": "Other",
+            "tags": [],
+            "certification": "untested",
+            "netbox_min_version": "4.5",
+            "netbox_max_version": null,
+            "notes": "NetBox Ping NG: ping, discover and monitor IP addresses in NetBox (maintained fork of netbox-ping)",
+            "recommended": true,
+            "documentation_url": "https://github.com/muratbulat/netbox-ping",
+            "downloads": {
+                "last_day": 10,
+                "last_week": 108,
+                "last_month": 108
+            }
+        },
+        "netbox-planning": {
+            "category": "Other",
+            "tags": [],
+            "certification": "untested",
+            "netbox_min_version": "4.7",
+            "netbox_max_version": null,
+            "notes": "NetBox plugin for planning boards, tasks, milestones, maintenance windows, planned changes and a calendar.",
+            "recommended": true,
+            "documentation_url": "https://github.com/muratbulat/netbox-planning",
+            "downloads": {
+                "last_day": 0,
+                "last_week": 121,
+                "last_month": 121
             }
         },
         "netbox-plugin-applications": {
@@ -3083,9 +3188,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 26,
-                "last_month": 167
+                "last_day": 3,
+                "last_week": 10,
+                "last_month": 173
             }
         },
         "netbox-plugin-auth-saml2": {
@@ -3098,9 +3203,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 65,
-                "last_week": 611,
-                "last_month": 2457
+                "last_day": 253,
+                "last_week": 949,
+                "last_month": 2832
             }
         },
         "netbox-plugin-autocabling": {
@@ -3113,9 +3218,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/bpapaylle/netbox-plugin-autocabling",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 32
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 23
             }
         },
         "netbox-plugin-bind-provisioner": {
@@ -3143,9 +3248,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-plugin-catalog",
             "downloads": {
-                "last_day": 0,
-                "last_week": 69,
-                "last_month": 388
+                "last_day": 4,
+                "last_week": 40,
+                "last_month": 415
             }
         },
         "netbox-plugin-config-officer-2": {
@@ -3158,9 +3263,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Juzekkk/netbox-plugin-config-officer-2",
             "downloads": {
-                "last_day": 1,
-                "last_week": 70,
-                "last_month": 443
+                "last_day": 0,
+                "last_week": 10,
+                "last_month": 186
             }
         },
         "netbox-plugin-device-library": {
@@ -3173,9 +3278,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 6,
-                "last_month": 31
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 28
             }
         },
         "netbox-plugin-device-map": {
@@ -3188,9 +3293,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/drygdryg/netbox-plugin-device-map",
             "downloads": {
-                "last_day": 1,
-                "last_week": 10,
-                "last_month": 59
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 54
             }
         },
         "netbox-plugin-dhcp": {
@@ -3203,9 +3308,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sys4/netbox-plugin-dhcp",
             "downloads": {
-                "last_day": 52,
-                "last_week": 293,
-                "last_month": 1476
+                "last_day": 34,
+                "last_week": 257,
+                "last_month": 1416
             }
         },
         "netbox-plugin-dns": {
@@ -3223,9 +3328,9 @@
             "featured": true,
             "documentation_url": "https://github.com/peteeckel/netbox-plugin-dns",
             "downloads": {
-                "last_day": 583,
-                "last_week": 4833,
-                "last_month": 20186
+                "last_day": 479,
+                "last_week": 4926,
+                "last_month": 20611
             }
         },
         "netbox-plugin-dns-bridge": {
@@ -3238,9 +3343,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Suraxius/netbox-plugin-bind-provisioner",
             "downloads": {
-                "last_day": 5,
-                "last_week": 51,
-                "last_month": 210
+                "last_day": 3,
+                "last_week": 29,
+                "last_month": 222
             }
         },
         "netbox-plugin-extensions": {
@@ -3253,9 +3358,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/dansheps/netbox-plugin-extensions/",
             "downloads": {
-                "last_day": 2,
-                "last_week": 8,
-                "last_month": 51
+                "last_day": 6,
+                "last_week": 14,
+                "last_month": 48
             }
         },
         "netbox-plugin-itsm": {
@@ -3268,9 +3373,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 14
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 11
             }
         },
         "netbox-plugin-mclag": {
@@ -3283,9 +3388,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 6,
-                "last_week": 23,
-                "last_month": 95
+                "last_day": 3,
+                "last_week": 31,
+                "last_month": 116
             }
         },
         "netbox-plugin-plan-drawing": {
@@ -3299,8 +3404,8 @@
             "documentation_url": "https://github.com/stblassitude/netbox-plugin-plan-drawing",
             "downloads": {
                 "last_day": 1,
-                "last_week": 9,
-                "last_month": 61
+                "last_week": 2,
+                "last_month": 48
             }
         },
         "netbox-plugin-prometheus-http-sd": {
@@ -3313,9 +3418,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 42
+                "last_day": 0,
+                "last_week": 10,
+                "last_month": 38
             }
         },
         "netbox-plugin-prometheus-sd": {
@@ -3328,9 +3433,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 33,
-                "last_week": 556,
-                "last_month": 2294
+                "last_day": 30,
+                "last_week": 667,
+                "last_month": 2418
             }
         },
         "netbox-plugin-reloader": {
@@ -3343,9 +3448,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Kani999/netbox-plugin-reloader",
             "downloads": {
-                "last_day": 3,
-                "last_week": 34,
-                "last_month": 86
+                "last_day": 0,
+                "last_week": 14,
+                "last_month": 81
             }
         },
         "netbox-plugin-sonance-amp": {
@@ -3358,9 +3463,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/stblassitude/netbox-plugin-sonance-amp",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 39
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 36
             }
         },
         "netbox-plugin-themes": {
@@ -3373,9 +3478,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/rcrawf/netbox-plugin-themes",
             "downloads": {
-                "last_day": 1,
-                "last_week": 2,
-                "last_month": 72
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 56
             }
         },
         "netbox-plugin-webhook-receiver": {
@@ -3388,9 +3493,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/LuPo/netbox-plugin-webhook-receiver",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 72
+                "last_day": 0,
+                "last_week": 7,
+                "last_month": 35
             }
         },
         "netbox-powerdns-sync": {
@@ -3403,9 +3508,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ArnesSI/netbox-powerdns-sync/",
             "downloads": {
-                "last_day": 3,
-                "last_week": 3,
-                "last_month": 52
+                "last_day": 0,
+                "last_week": 6,
+                "last_month": 37
             }
         },
         "netbox-poweroutage": {
@@ -3419,8 +3524,8 @@
             "documentation_url": "https://github.com/sieteunoseis/netbox-poweroutage",
             "downloads": {
                 "last_day": 2,
-                "last_week": 264,
-                "last_month": 264
+                "last_week": 32,
+                "last_month": 296
             }
         },
         "netbox-prefix-map": {
@@ -3433,9 +3538,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Whaxion/netbox-prefix-map.git",
             "downloads": {
-                "last_day": 6,
-                "last_week": 35,
-                "last_month": 136
+                "last_day": 3,
+                "last_week": 19,
+                "last_month": 131
             }
         },
         "netbox-prometheus-sd": {
@@ -3449,8 +3554,8 @@
             "documentation_url": "https://github.com/zelfix/netbox-prometheus-sd",
             "downloads": {
                 "last_day": 1,
-                "last_week": 6,
-                "last_month": 55
+                "last_week": 5,
+                "last_month": 34
             }
         },
         "netbox-proxbox": {
@@ -3463,9 +3568,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1298,
-                "last_week": 13713,
-                "last_month": 40950
+                "last_day": 1800,
+                "last_week": 9597,
+                "last_month": 46949
             }
         },
         "netbox-proxmox-power-button": {
@@ -3478,9 +3583,9 @@
             "recommended": true,
             "documentation_url": "https://git.bjphoster.com/source/netbox-proxmox-power-button",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 17
+                "last_day": 0,
+                "last_week": 4,
+                "last_month": 19
             }
         },
         "netbox-proxy-plugin": {
@@ -3493,9 +3598,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/thomaschristory/netbox-proxy-plugin",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 63
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 34
             }
         },
         "netbox-prtg": {
@@ -3508,9 +3613,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-prtg",
             "downloads": {
-                "last_day": 14,
-                "last_week": 249,
-                "last_month": 477
+                "last_day": 27,
+                "last_week": 71,
+                "last_month": 538
             }
         },
         "netbox-ptov": {
@@ -3523,9 +3628,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 5,
-                "last_week": 23,
-                "last_month": 181
+                "last_day": 49,
+                "last_week": 71,
+                "last_month": 207
             }
         },
         "netbox-pve-sync": {
@@ -3538,9 +3643,9 @@
             "recommended": true,
             "documentation_url": "https://git.creekorful.cloud/creekorful/netbox-pve-sync",
             "downloads": {
-                "last_day": 7,
-                "last_week": 11,
-                "last_month": 82
+                "last_day": 4,
+                "last_week": 14,
+                "last_month": 89
             }
         },
         "netbox-python": {
@@ -3553,9 +3658,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 45,
-                "last_week": 676,
-                "last_month": 2121
+                "last_day": 73,
+                "last_week": 976,
+                "last_month": 2634
             }
         },
         "netbox-qrcode": {
@@ -3568,9 +3673,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/netbox-community/netbox-qrcode",
             "downloads": {
-                "last_day": 56,
-                "last_week": 1184,
-                "last_month": 5970
+                "last_day": 119,
+                "last_week": 1688,
+                "last_month": 6187
             }
         },
         "netbox-rack-design": {
@@ -3583,9 +3688,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 11,
-                "last_week": 47,
-                "last_month": 344
+                "last_day": 2,
+                "last_week": 56,
+                "last_month": 246
             }
         },
         "netbox-rbac": {
@@ -3598,9 +3703,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ebusto/netbox-rbac",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 60
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 41
             }
         },
         "netbox-render": {
@@ -3613,9 +3718,9 @@
             "recommended": true,
             "documentation_url": "https://pypi.org/project/netbox-render/",
             "downloads": {
-                "last_day": 2,
-                "last_week": 14,
-                "last_month": 64
+                "last_day": 0,
+                "last_week": 7,
+                "last_month": 53
             }
         },
         "netbox-reorder-rack": {
@@ -3628,9 +3733,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/minitriga/netbox-reorder-rack/",
             "downloads": {
-                "last_day": 168,
-                "last_week": 1937,
-                "last_month": 7426
+                "last_day": 299,
+                "last_week": 2596,
+                "last_month": 8438
             }
         },
         "netbox-rir-manager": {
@@ -3644,8 +3749,8 @@
             "documentation_url": "https://github.com/jsenecal/netbox-rir-manager",
             "downloads": {
                 "last_day": 1,
-                "last_week": 16,
-                "last_month": 83
+                "last_week": 6,
+                "last_month": 45
             }
         },
         "netbox-routing": {
@@ -3658,9 +3763,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 49,
-                "last_week": 770,
-                "last_month": 3462
+                "last_day": 86,
+                "last_week": 893,
+                "last_month": 3660
             }
         },
         "netbox-routing-complex": {
@@ -3673,9 +3778,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 7,
-                "last_month": 95
+                "last_day": 0,
+                "last_week": 43,
+                "last_month": 101
             }
         },
         "netbox-routing-plugin": {
@@ -3688,9 +3793,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 47,
-                "last_month": 294
+                "last_day": 0,
+                "last_week": 18,
+                "last_month": 147
             }
         },
         "netbox-routing-protocols": {
@@ -3703,9 +3808,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jasonyates/netbox-routing-protocols",
             "downloads": {
-                "last_day": 1,
-                "last_week": 9,
-                "last_month": 45
+                "last_day": 90,
+                "last_week": 197,
+                "last_month": 234
             }
         },
         "netbox-rpki": {
@@ -3718,9 +3823,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 6,
-                "last_week": 15,
-                "last_month": 185
+                "last_day": 2,
+                "last_week": 9,
+                "last_month": 138
             }
         },
         "netbox-sanitize-rss": {
@@ -3733,9 +3838,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 12,
-                "last_month": 64
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 42
             }
         },
         "netbox-scion": {
@@ -3748,9 +3853,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/anapaya/netbox-scion",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 41
+                "last_day": 0,
+                "last_week": 2,
+                "last_month": 23
             }
         },
         "netbox-scope-switcher": {
@@ -3763,9 +3868,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Du10777/netbox-scope-switcher",
             "downloads": {
-                "last_day": 1,
-                "last_week": 14,
-                "last_month": 47
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 44
             }
         },
         "netbox-script-manager": {
@@ -3778,9 +3883,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/kkthxbye-code/netbox_script_manager",
             "downloads": {
-                "last_day": 2,
-                "last_week": 2,
-                "last_month": 54
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 49
             }
         },
         "netbox-scripthelper": {
@@ -3793,9 +3898,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/k1nky/netbox-scripthelper-plugin",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 59
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 37
             }
         },
         "netbox-scripts": {
@@ -3809,8 +3914,8 @@
             "documentation_url": "https://github.com/netbox-community/netbox-scripts",
             "downloads": {
                 "last_day": 1,
-                "last_week": 32,
-                "last_month": 308
+                "last_week": 122,
+                "last_month": 338
             }
         },
         "netbox-scripts-lib": {
@@ -3823,9 +3928,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 54,
-                "last_month": 216
+                "last_day": 0,
+                "last_week": 7,
+                "last_month": 169
             }
         },
         "netbox-sdk": {
@@ -3838,9 +3943,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/emersonfelipesp/netbox-sdk",
             "downloads": {
-                "last_day": 76,
-                "last_week": 6400,
-                "last_month": 19098
+                "last_day": 10,
+                "last_week": 2488,
+                "last_month": 16613
             }
         },
         "netbox-secrets": {
@@ -3853,9 +3958,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Onemind-Services-LLC/netbox-secrets/",
             "downloads": {
-                "last_day": 75,
-                "last_week": 700,
-                "last_month": 3462
+                "last_day": 27,
+                "last_week": 801,
+                "last_month": 3445
             }
         },
         "netbox-secrets-manager": {
@@ -3868,9 +3973,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sfcompute/netbox-secrets-manager",
             "downloads": {
-                "last_day": 2,
-                "last_week": 22,
-                "last_month": 117
+                "last_day": 1,
+                "last_week": 35,
+                "last_month": 119
             }
         },
         "netbox-secretstore": {
@@ -3883,9 +3988,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/dansheps/netbox-secretstore/",
             "downloads": {
-                "last_day": 3,
-                "last_week": 12,
-                "last_month": 120
+                "last_day": 0,
+                "last_week": 38,
+                "last_month": 102
             }
         },
         "netbox-security": {
@@ -3898,9 +4003,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/andy-shady-org/netbox-security",
             "downloads": {
-                "last_day": 28,
-                "last_week": 560,
-                "last_month": 2635
+                "last_day": 55,
+                "last_week": 695,
+                "last_month": 2744
             }
         },
         "netbox-service-canvas": {
@@ -3913,9 +4018,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Jasper-Claus/netbox-service-canvas",
             "downloads": {
-                "last_day": 12,
-                "last_week": 410,
-                "last_month": 844
+                "last_day": 6,
+                "last_week": 162,
+                "last_month": 1006
             }
         },
         "netbox-services": {
@@ -3928,9 +4033,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 25,
-                "last_week": 51,
-                "last_month": 246
+                "last_day": 0,
+                "last_week": 39,
+                "last_month": 221
             }
         },
         "netbox-site-context": {
@@ -3944,8 +4049,8 @@
             "documentation_url": "",
             "downloads": {
                 "last_day": 1,
-                "last_week": 16,
-                "last_month": 55
+                "last_week": 5,
+                "last_month": 48
             }
         },
         "netbox-sitemap": {
@@ -3973,9 +4078,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ICTU/netbox_slm/",
             "downloads": {
-                "last_day": 2,
-                "last_week": 114,
-                "last_month": 602
+                "last_day": 6,
+                "last_week": 92,
+                "last_month": 633
             }
         },
         "netbox-snmp": {
@@ -3988,9 +4093,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 3,
-                "last_month": 25
+                "last_month": 20
             }
         },
         "netbox-software-tracker": {
@@ -4003,9 +4108,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jysk-network/netbox-software-tracker",
             "downloads": {
-                "last_day": 1,
-                "last_week": 22,
-                "last_month": 78
+                "last_day": 4,
+                "last_week": 56,
+                "last_month": 119
             }
         },
         "netbox-spatial-lens": {
@@ -4018,9 +4123,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/antoinekh/netbox-spatial-lens",
             "downloads": {
-                "last_day": 7,
-                "last_week": 248,
-                "last_month": 554
+                "last_day": 10,
+                "last_week": 210,
+                "last_month": 740
             }
         },
         "netbox-sqids": {
@@ -4033,9 +4138,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jsenecal/netbox-sqids",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 32
+                "last_day": 0,
+                "last_week": 8,
+                "last_month": 30
             }
         },
         "netbox-sqlquery": {
@@ -4048,9 +4153,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ravinald/netbox-sqlquery",
             "downloads": {
-                "last_day": 5,
-                "last_week": 126,
-                "last_month": 152
+                "last_day": 0,
+                "last_week": 29,
+                "last_month": 177
             }
         },
         "netbox-ssh-browser": {
@@ -4063,8 +4168,8 @@
             "recommended": true,
             "documentation_url": "https://github.com/bleblas2/netbox-ssh-browser",
             "downloads": {
-                "last_day": 9,
-                "last_week": 14,
+                "last_day": 2,
+                "last_week": 4,
                 "last_month": 36
             }
         },
@@ -4078,9 +4183,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ctrl-alt-automate/netbox-ssl",
             "downloads": {
-                "last_day": 11,
-                "last_week": 98,
-                "last_month": 498
+                "last_day": 8,
+                "last_week": 114,
+                "last_month": 483
             }
         },
         "netbox-static-routes-communities": {
@@ -4093,9 +4198,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/MarlonSieker/netbox-static-routes-communities",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 21
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 15
             }
         },
         "netbox-storage": {
@@ -4108,9 +4213,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 26,
-                "last_week": 116,
-                "last_month": 1617
+                "last_day": 7,
+                "last_week": 1171,
+                "last_month": 1912
             }
         },
         "netbox-storage-plugin": {
@@ -4123,9 +4228,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/viroge/netbox-storage",
             "downloads": {
-                "last_day": 4,
-                "last_week": 13,
-                "last_month": 46
+                "last_day": 0,
+                "last_week": 12,
+                "last_month": 45
             }
         },
         "netbox-stratagram": {
@@ -4138,9 +4243,9 @@
             "recommended": true,
             "documentation_url": "https://stratagram.app/",
             "downloads": {
-                "last_day": 17,
-                "last_week": 73,
-                "last_month": 1269
+                "last_day": 150,
+                "last_week": 188,
+                "last_month": 933
             }
         },
         "netbox-super-cli": {
@@ -4155,7 +4260,7 @@
             "downloads": {
                 "last_day": 1,
                 "last_week": 22,
-                "last_month": 294
+                "last_month": 198
             }
         },
         "netbox-svm": {
@@ -4168,9 +4273,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/hocchudong/netbox-software-version-manager",
             "downloads": {
-                "last_day": 1,
-                "last_week": 3,
-                "last_month": 41
+                "last_day": 0,
+                "last_week": 5,
+                "last_month": 33
             }
         },
         "netbox-sync-status": {
@@ -4183,9 +4288,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jysk-dev/netbox-sync-status",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 65
+                "last_day": 27,
+                "last_week": 29,
+                "last_month": 73
             }
         },
         "netbox-tenant-switcher": {
@@ -4198,9 +4303,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/Du10777/netbox-tenant-switcher",
             "downloads": {
-                "last_day": 1,
-                "last_week": 8,
-                "last_month": 30
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 27
             }
         },
         "netbox-textdatastore": {
@@ -4213,9 +4318,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/shrank/netbox_textdatastore",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 29
+                "last_day": 14,
+                "last_week": 19,
+                "last_month": 39
             }
         },
         "netbox-tokens": {
@@ -4243,9 +4348,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 2,
-                "last_week": 7,
-                "last_month": 48
+                "last_day": 0,
+                "last_week": 5,
+                "last_month": 43
             }
         },
         "netbox-tools": {
@@ -4258,9 +4363,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 42
+                "last_day": 0,
+                "last_week": 3,
+                "last_month": 36
             }
         },
         "netbox-topology-explorer": {
@@ -4273,9 +4378,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/SelfSimon/netbox-topology-explorer",
             "downloads": {
-                "last_day": 1,
-                "last_week": 19,
-                "last_month": 191
+                "last_day": 2,
+                "last_week": 14,
+                "last_month": 188
             }
         },
         "netbox-topology-views": {
@@ -4288,9 +4393,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/mattieserver/netbox-topology-views",
             "downloads": {
-                "last_day": 673,
-                "last_week": 6726,
-                "last_month": 28146
+                "last_day": 740,
+                "last_week": 7490,
+                "last_month": 28860
             }
         },
         "netbox-tunnels2": {
@@ -4304,8 +4409,8 @@
             "documentation_url": "https://github.com/robertlynch3/netbox-tunnels2",
             "downloads": {
                 "last_day": 1,
-                "last_week": 12,
-                "last_month": 100
+                "last_week": 9,
+                "last_month": 84
             }
         },
         "netbox-types": {
@@ -4318,9 +4423,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/retigra/netbox-types",
             "downloads": {
-                "last_day": 24,
-                "last_week": 69,
-                "last_month": 182
+                "last_day": 0,
+                "last_week": 35,
+                "last_month": 194
             }
         },
         "netbox-unacceptable-events": {
@@ -4333,9 +4438,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 46
+                "last_day": 0,
+                "last_week": 8,
+                "last_month": 35
             }
         },
         "netbox-unacceptable-events-users-computers": {
@@ -4348,8 +4453,8 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
+                "last_day": 0,
+                "last_week": 7,
                 "last_month": 71
             }
         },
@@ -4363,9 +4468,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ondryadev/netbox-unifi",
             "downloads": {
-                "last_day": 2,
-                "last_week": 4,
-                "last_month": 32
+                "last_day": 0,
+                "last_week": 21,
+                "last_month": 43
             }
         },
         "netbox-unifi-sync": {
@@ -4378,9 +4483,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/unifi2netbox/netbox-unifi-sync",
             "downloads": {
-                "last_day": 55,
+                "last_day": 22,
                 "last_week": 209,
-                "last_month": 985
+                "last_month": 1070
             }
         },
         "netbox-user-credentials-plugin": {
@@ -4393,9 +4498,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ilyjorsey/netbox-user-credentials-plugin/",
             "downloads": {
-                "last_day": 3,
-                "last_week": 18,
-                "last_month": 97
+                "last_day": 0,
+                "last_week": 21,
+                "last_month": 94
             }
         },
         "netbox-users-and-computers": {
@@ -4408,9 +4513,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 239
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 206
             }
         },
         "netbox-validity": {
@@ -4423,9 +4528,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 8,
-                "last_week": 490,
-                "last_month": 2343
+                "last_day": 20,
+                "last_week": 601,
+                "last_month": 2476
             }
         },
         "netbox-vcenter-server": {
@@ -4443,9 +4548,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-vcenter-server",
             "downloads": {
-                "last_day": 13,
-                "last_week": 237,
-                "last_month": 1111
+                "last_day": 18,
+                "last_week": 119,
+                "last_month": 1170
             }
         },
         "netbox-vcloud": {
@@ -4458,9 +4563,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 6,
-                "last_month": 68
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 44
             }
         },
         "netbox-virtual-circuit-plugin": {
@@ -4473,9 +4578,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/vapor-ware/netbox-virtual-circuit-plugin",
             "downloads": {
-                "last_day": 2,
-                "last_week": 18,
-                "last_month": 90
+                "last_day": 1,
+                "last_week": 34,
+                "last_month": 113
             }
         },
         "netbox-virtual-tour": {
@@ -4488,9 +4593,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/ds2600/netbox-virtual-tour",
             "downloads": {
-                "last_day": 1,
-                "last_week": 4,
-                "last_month": 19
+                "last_day": 0,
+                "last_week": 1,
+                "last_month": 17
             }
         },
         "netbox-vitalqip": {
@@ -4508,9 +4613,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/sieteunoseis/netbox-vitalqip",
             "downloads": {
-                "last_day": 9,
-                "last_week": 394,
-                "last_month": 603
+                "last_day": 3,
+                "last_week": 54,
+                "last_month": 650
             }
         },
         "netbox-vlan-manager": {
@@ -4523,9 +4628,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/miyuk/netbox-vlan-manager/",
             "downloads": {
-                "last_day": 1,
-                "last_week": 2,
-                "last_month": 46
+                "last_day": 0,
+                "last_week": 12,
+                "last_month": 47
             }
         },
         "netbox-vmanage-sync": {
@@ -4538,9 +4643,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/bleblas2/netbox-vmanage-sync",
             "downloads": {
-                "last_day": 1,
-                "last_week": 7,
-                "last_month": 26
+                "last_day": 0,
+                "last_week": 0,
+                "last_month": 22
             }
         },
         "netbox-vrf-context": {
@@ -4553,9 +4658,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
+                "last_day": 0,
                 "last_week": 3,
-                "last_month": 16
+                "last_month": 15
             }
         },
         "netbox-wdm": {
@@ -4568,9 +4673,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/jsenecal/netbox-wdm",
             "downloads": {
-                "last_day": 2,
-                "last_week": 66,
-                "last_month": 509
+                "last_day": 4,
+                "last_week": 60,
+                "last_month": 447
             }
         },
         "netbox-widget-chart": {
@@ -4583,9 +4688,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 1,
-                "last_week": 5,
-                "last_month": 22
+                "last_day": 0,
+                "last_week": 4,
+                "last_month": 21
             }
         },
         "netbox-windows-dhcp": {
@@ -4599,8 +4704,8 @@
             "documentation_url": "https://github.com/averyhabbott/netbox-windows-dhcp",
             "downloads": {
                 "last_day": 0,
-                "last_week": 4,
-                "last_month": 68
+                "last_week": 3,
+                "last_month": 47
             }
         },
         "netbox-windows-dhcp-plugin": {
@@ -4613,9 +4718,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/thomaschristory/netbox-windows-dhcp-plugin",
             "downloads": {
-                "last_day": 1,
-                "last_week": 70,
-                "last_month": 1703
+                "last_day": 7,
+                "last_week": 67,
+                "last_month": 1462
             }
         },
         "netbox-zabbix": {
@@ -4628,9 +4733,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/dansheps/netbox-zabbix/",
             "downloads": {
-                "last_day": 1,
-                "last_week": 8,
-                "last_month": 29
+                "last_day": 6,
+                "last_week": 40,
+                "last_month": 62
             }
         },
         "netbox-zabbix-sync": {
@@ -4643,9 +4748,9 @@
             "recommended": true,
             "documentation_url": "https://github.com/TheNetworkGuy/netbox-zabbix-sync",
             "downloads": {
-                "last_day": 89,
-                "last_week": 122,
-                "last_month": 352
+                "last_day": 2,
+                "last_week": 159,
+                "last_month": 429
             }
         },
         "netbox-zabbix-sync-plugin": {
@@ -4658,9 +4763,9 @@
             "recommended": true,
             "documentation_url": "",
             "downloads": {
-                "last_day": 92,
-                "last_week": 100,
-                "last_month": 122
+                "last_day": 2,
+                "last_week": 29,
+                "last_month": 148
             }
         },
         "nextbox-ui-plugin": {
@@ -4679,9 +4784,9 @@
             "featured": true,
             "documentation_url": "https://github.com/iDebugAll/nextbox-ui-plugin",
             "downloads": {
-                "last_day": 14,
-                "last_week": 109,
-                "last_month": 466
+                "last_day": 6,
+                "last_week": 76,
+                "last_month": 402
             }
         }
     },
